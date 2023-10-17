@@ -1,0 +1,38 @@
+## Process
+
+The application will be implemented in 6 iterations. Each iteration has a duration of one week. 
+
+At the start of each iteration, the project pland and project requirements are reviewed and updated as necessary, and an iteration plan is created.  A task board and issues are used to record and track work and defects.
+
+## Timeline
+
+| Iteration | Features |
+|:---------:|----------|
+|     1     | UML domain model. |
+| | Django model, Basic views and urls that are in a web page. |
+|     2     | Design a home page. |
+| | Design a login and signup pages. |
+| | Automatic running of authentication unit tests. |
+|     3     | Improve the appearance of the login ,sign up and home page.
+| | Design `Encouragement`, `Trick hub` and `Summary hub` features views and urls. |
+| | Automatic running of view unit tests. |
+|     4     | Improve appearance of `Encouragement`, `Trick hub`, `Summary hub` page. |
+|     5     | Design and improve `Review hub` views.
+| | Automatic running of Review hub unit tests. |
+|     6     | Add “How to Run” instructions that include using the virtual env. |
+| | Improve appearance of each feature template. |
+
+## Milestones
+
+| Iteration | Milestone |
+|:---------:|-----------|
+|     1     | A |
+
+
+## Technology and Tools
+
+* `Python` programming language to implement the application.
+* `Django` web framework.
+* `Github` for source code repository, issue tracking, and automatic testing.
+* `Github Wiki` for project documents.
+* `Github Project` for backlog, task planning, and task boards iteration work management.

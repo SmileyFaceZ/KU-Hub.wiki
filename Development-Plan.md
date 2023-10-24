@@ -1,10 +1,10 @@
-## Process
+## Software Process
 
 The application will be implemented in 6 iterations. Each iteration has a duration of one week. 
 
 At the start of each iteration, the project pland and project requirements are reviewed and updated as necessary, and an iteration plan is created.  A task board and issues are used to record and track work and defects.
 
-## Timeline
+## Iterations Timeline
 
 | Iteration | Features |
 |:---------:|----------|

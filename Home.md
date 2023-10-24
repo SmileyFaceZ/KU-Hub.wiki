@@ -1,4 +1,4 @@
-# Welcome to KU-hub wiki 🌟
+# Welcome to KU-Hub wiki 🌟
 KU-Hub is a **community platform** that allows users to **share** summary sheets, **review** the subject, share **tricks**, or even give **encouragement** to each other. 🤝📚
 
 ## Documents 📄

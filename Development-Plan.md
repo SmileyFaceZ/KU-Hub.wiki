@@ -4,7 +4,7 @@ The application will be implemented in 6 iterations. Each iteration has a durati
 
 At the start of each iteration, the project pland and project requirements are reviewed and updated as necessary, and an iteration plan is created.  A task board and issues are used to record and track work and defects.
 
-## Iterations Timeline
+## Iteration Timelines
 
 | Iteration | Features |
 |:---------:|----------|
@@ -26,7 +26,30 @@ At the start of each iteration, the project pland and project requirements are r
 
 | Iteration | Milestone |
 |:---------:|-----------|
-|     1     | A |
+|     1     | Complete domain model. | 
+| | Has a GitHub repository. |
+| | Has a GitHub wiki. |
+| | Has a basic Django model. |
+|     2     | Has an authentication system. |
+| | Has an authentication unit test. |
+| | Homepage is available. |
+|     3     | Has a better authentication page. |
+| | Encouragement, trick hub and summary hub page are available. |
+| | Has unit tests for the views. |
+|     4     | Better looking Encouragement, Trick hub and summary hub page. | 
+| | Plan Hub page is available. |
+| | Has unit tests for the views. |
+|     5     | Better looking plan hub and reviews page. |
+| | Plan Hub page is available. |
+| | Has unit tests for the views. |
+|     6     | An overall better looking web page. |
+| | No bugs are found. |
+| | Passes all unit tests. |
+
+
+
+
+
 
 
 ## Technology and Tools

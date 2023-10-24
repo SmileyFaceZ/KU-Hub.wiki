@@ -1,13 +1,14 @@
-Welcome to the KU-Hub wiki!
+# Welcome to KU-hub wiki 🌟
+KU-Hub is a **community platform** that allows users to **share** summary sheets, **review** the subject, share **tricks**, or even give **encouragement** to each other. 🤝📚
 
-# Documents
+## Documents 📄
 
 * [[Vision Statement]]
 * [[Requirements]]
 * [[Development Plan]]
 * [[Domain Model]]
 
-# Iteration Plans
+## Iteration Plans 🔄
 
 * [[Iteration 1 Plan]]
 * [[Iteration 2 Plan]]
@@ -16,5 +17,6 @@ Welcome to the KU-Hub wiki!
 * [[Iteration 5 Plan]]
 * [[Iteration 6 Plan]]
 
-# Project Board
+## Project Board 🚀
+
 * [Project Board](https://github.com/users/SmileyFaceZ/projects/1)

@@ -22,7 +22,7 @@ There are other free web-based applications cater to similar needs. One such pro
 2. `Summary Hub system`: 
     - Students can post their summary notes for other students who study the subject. 
     - Students can write lesson summaries for each subject.
-3. `Class review Hub system`: Students can write reviews for each subject. Describe what the subject is like overall. 
+3. `Review Hub system`: Students can write reviews for each subject. Describe what the subject is like overall. 
 4. `Tricks Hub system`: Students can share effective learning techniques for each subject on the platform.
 5. `Encouragement system`: 
     - Students can post encouraging messages to support others who may be feeling discouraged or struggling with their studies.

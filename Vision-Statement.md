@@ -9,17 +9,13 @@ After our research on how to improve the study environment of KU students, we tr
 
 ## Vision
 
--
-
-## Additional Detail
-
--
+The application is intended for KU students who want to gain more knowledge regarding both their fields of study and others such as planning, or want to learn new study tricks from other students. We developers decided to choose this topic because we want to help KU students who are struggling with studying and feeling burnt out by giving a public space for them to share their knowledge and gain some new knowledge, too. We hope that our application will help those KU students in need of assistance more or less.
 
 ## Alternative Products and Solutions
 
-There are other free web-based applications for conducting polls and surveys. Two such products are:
+There are other free web-based applications cater to similar needs. One such products are:
 
-* KUclap - KU General Education courses reviews web application, the place where KU students can create, read and share the reviews! 
+* `KUclap` - KU General Education courses reviews web application, the place where KU students can create, read and share the reviews! 
 
 ## Main Features
 1. `Authentication system`: Students can Sign-up and log-in.

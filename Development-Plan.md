@@ -10,8 +10,8 @@ At the start of each iteration, the project pland and project requirements are r
 |:---------:|----------|
 |     1     | UML domain model. |
 | | Django model, Basic views and urls that are in a web page. |
-|     2     | Design a home page. |
-| | Design a login and signup pages. |
+|     2     | Design a Review-Hub page. |
+| | Design a login pages. |
 | | Automatic running of authentication unit tests. |
 |     3     | Improve the appearance of the login ,sign up and home page.
 | | Design `Encouragement`, `Trick hub` and `Summary hub` features views and urls. |
@@ -33,23 +33,6 @@ At the start of each iteration, the project pland and project requirements are r
 |     2     | Has an authentication system. |
 | | Has an authentication unit test. |
 | | Homepage is available. |
-|     3     | Has a better authentication page. |
-| | Encouragement, trick hub and summary hub page are available. |
-| | Has unit tests for the views. |
-|     4     | Better looking Encouragement, Trick hub and summary hub page. | 
-| | Plan Hub page is available. |
-| | Has unit tests for the views. |
-|     5     | Better looking plan hub and reviews page. |
-| | Plan Hub page is available. |
-| | Has unit tests for the views. |
-|     6     | An overall better looking web page. |
-| | No bugs are found. |
-| | Passes all unit tests. |
-
-
-
-
-
 
 
 ## Technology and Tools

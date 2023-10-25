@@ -13,6 +13,7 @@ The application is intended for KU students who want to gain more knowledge rega
 
 ## Mockup UI
 ![Mockup UI KU-Hub]
+<img src="https://media.discordapp.net/attachments/1138113303927857182/1166423461208543303/Screenshot_2566-10-25_at_00.09.53.png?ex=654a6f80&is=6537fa80&hm=ec5b2a55440a9fa633a6d4b3e82dcdcff00cc1f98e07a6adb97ded12a6e749a5&=&width=2030&height=1138" style="width:5px; height:20px;">
 
 ## Alternative Products and Solutions
 

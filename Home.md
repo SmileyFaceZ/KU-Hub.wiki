@@ -6,6 +6,7 @@ KU-Hub is a **community platform** that allows users to **share** summary sheets
 * [[Vision Statement]]
 * [[Requirements]]
 * [[Development Plan]]
+* [[Coding Style]]
 * [[Domain Model]]
 
 ## Iteration Plans 🔄

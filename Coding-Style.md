@@ -12,10 +12,10 @@ class Post(models.Model):
     :model:`auth.User` username: The user who posted the post.
     :model:`Tags` tag_id: The tag associated with the post.
 
-    :attribute post_content: The content of the post.
-    :attribute post_date: The date the post was posted.
-    :attribute post_likes: The number of likes post has.
-    :attribute post_dislikes: The number of dislikes post has.
+    :field post_content: The content of the post.
+    :field post_date: The date the post was posted.
+    :field post_likes: The number of likes post has.
+    :field post_dislikes: The number of dislikes post has.
     """
 
     username = models.ForeignKey('auth.User', on_delete=models.CASCADE)

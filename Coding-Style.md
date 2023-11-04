@@ -5,19 +5,30 @@ The code styles we implement for this project are
 We will use the Sphinx style of docstrings, type hints to describe parameters and return variables' type
 
 ```py
-def sphinx_docstrings(num1: int, num2: int) -> int:
-    """Add up two integer numbers.
+class Post(models.Model):
+    """Represents a post with content, date, likes, dislikes, user, and tag.
 
-    This function simply wraps the ``+`` operator, and does not
-    do anything interesting, except for illustrating what
-    the docstring of a very simple function looks like.
+    And related to another model
+    :model:`auth.User` username: The user who posted the post.
+    :model:`Tags` tag_id: The tag associated with the post.
 
-    :param num1: First number to add.
-    :param num2: Second number to add.
-    :returns:  The sum of ``num1`` and ``num2``.
-    :raises AnyError: If anything bad happens.
+    :attribute post_content: The content of the post.
+    :attribute post_date: The date the post was posted.
+    :attribute post_likes: The number of likes post has.
+    :attribute post_dislikes: The number of dislikes post has.
     """
-    return num1 + num2
+
+    username = models.ForeignKey('auth.User', on_delete=models.CASCADE)
+    post_content = models.CharField(max_length=200)
+    post_date = models.DateTimeField('date posted', null=True, blank=True)
+    post_likes = models.IntegerField(default=0)
+    post_dislikes = models.IntegerField(default=0)
+    tag_id = models.ForeignKey('Tags', on_delete=models.CASCADE, default=1)
+
+    def was_published_recently_post(self) -> bool:
+        """Return True if the post was published within the last day."""
+        now = timezone.now()
+        return now - datetime.timedelta(days=1) <= self.post_date <= now
 ```
 
 2. Imports will be on separate lines and Absolute imports
@@ -36,7 +47,11 @@ from kuhub.models import post
 
 We will use 4 spaces per indentation level. (Or taps to stay consistent)
 
-5. Style Checker
+5. Maximum line length
+
+We set the limit all lines to a maximum of 79 characters.
+
+6. Style Checker
 
 We will run `flake8`, `pylint`, and `mypy` when pushing code to the remote repository.
 

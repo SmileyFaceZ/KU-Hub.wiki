@@ -12,7 +12,6 @@ After our research on how to improve the study environment of KU students, we tr
 The application is intended for KU students who want to gain more knowledge regarding both their fields of study and others such as planning, or want to learn new study tricks from other students. We developers decided to choose this topic because we want to help KU students who are struggling with studying and feeling burnt out by giving a public space for them to share their knowledge and gain some new knowledge, too. We hope that our application will help those KU students in need of assistance more or less.
 
 ## Mockup UI
-![Mockup UI KU-Hub]
 <img src="https://media.discordapp.net/attachments/1138113303927857182/1166423461208543303/Screenshot_2566-10-25_at_00.09.53.png?ex=654a6f80&is=6537fa80&hm=ec5b2a55440a9fa633a6d4b3e82dcdcff00cc1f98e07a6adb97ded12a6e749a5&=&width=2030&height=1138" style="width:100px; height:100px;">
 
 ## Alternative Products and Solutions

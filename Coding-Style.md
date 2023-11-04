@@ -1,6 +1,6 @@
-# The code styles we implement for this project are
+The code styles we implement for this project are
 
-## Sphinx Docstrings and type hints
+1. Sphinx Docstrings and type hints
 
 We will use the Sphinx style of docstrings, type hints to describe parameters and return variables' type
 
@@ -20,23 +20,23 @@ def sphinx_docstrings(num1: int, num2: int) -> int:
     return num1 + num2
 ```
 
-## Imports will be on separate lines and Absolute imports
+2. Imports will be on separate lines and Absolute imports
 
 ```py
 from kuhub.models import post
 ```
 
-## Naming Convention
+3. Naming Convention
 
 * Variables are named using Snake Case. i.e. `example_veriable` 
 * Classes are named using Camel Case. i.e. `ExampleClass`
 * Constant variables are named in all capitals letters with underscores. i.e. `CONSTANT_VARIABLE`
 
-## Indentation
+4. Indentation
 
 We will use 4 spaces per indentation level. (Or taps to stay consistent)
 
-## Style Checker
+5. Style Checker
 
 We will run `flake8`, `pylint`, and `mypy` when pushing code to the remote repository.
 

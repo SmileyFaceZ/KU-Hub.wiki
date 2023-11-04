@@ -34,7 +34,7 @@ class Post(models.Model):
 2. Imports will be on separate lines and Absolute imports
 
 ```py
-from kuhub.models import post
+from kuhub.models import Post
 ```
 
 3. Naming Convention

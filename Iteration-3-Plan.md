@@ -1,4 +1,6 @@
 ## Goals
+
+## Features
 * Improve the appearance of the login, sign-up, and home page.
 * Design `Encouragement`, `Tricks hub`, and `Summary hub` features views and urls.
 * Automatic running of view unit tests.

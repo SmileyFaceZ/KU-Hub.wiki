@@ -13,26 +13,46 @@ At the start of each iteration, the project pland and project requirements are r
 |     2     | Design a Review-Hub page. |
 | | Design a login pages. |
 | | Automatic running of authentication unit tests. |
-|     3     | Improve the appearance of the login ,sign up and home page.
-| | Design `Encouragement`, `Trick hub` and `Summary hub` features views and urls. |
+|     3     | Improve the appearance of the login, sign-up, and home page.
+| | Design `Encouragement`, `Tricks hub`, and `Summary hub` features views and urls. |
 | | Automatic running of view unit tests. |
-|     4     | Improve appearance of `Encouragement`, `Trick hub`, `Summary hub` page. |
+|     4     | Improve the appearance of `Encouragement`, `Trick hub`, and `Summary hub` pages. |
+|| Authenticated users can create posts.|
+|| Users can see their profile account page.|
+|| Users can like and dislike posts.|
 |     5     | Design and improve `Review hub` views.
-| | Automatic running of Review hub unit tests. |
-|     6     | Add “How to Run” instructions that include using the virtual env. |
-| | Improve appearance of each feature template. |
+|| Automatic running of unit tests. |
+|| Users can see the notification page.|
+|| Users can post their comments on others' posts.|
+|| Users can search for content.|
+|     6     | Users can edit their posts.|
+|| Add “How to Run” instructions that include using the virtual env. |
+| | Improve the appearance of each feature template. |
 
 ## Milestones
 
 | Iteration | Milestone |
 |:---------:|-----------|
-|     1     | Complete domain model. | 
+|     1     | Completed domain model. | 
 | | Has a GitHub repository. |
 | | Has a GitHub wiki. |
 | | Has a basic Django model. |
 |     2     | Has an authentication system. |
 | | Has an authentication unit test. |
 | | Homepage is available. |
+|     3     | Has log-in, and sign-up pages|
+| | Has `Encouragement`, `Tricks hub`, and `Summary hub` pages showing posts. |
+| | Automatic running of log-in view unit tests. |
+|     4     | Authenticated users can create posts. |
+|| Has a profile account page.|
+|| Users can like and dislike posts.|
+|     5     | Automatic running of unit tests. |
+|| Has a notification page.|
+|| Users can post their comments on others' posts.|
+|| Users can search for content.|
+|     6     | Users can edit their posts.|
+|| Has “How to Run” instructions that include using the virtual env.|
+|| Fixing bugs |
 
 
 ## Technology and Tools

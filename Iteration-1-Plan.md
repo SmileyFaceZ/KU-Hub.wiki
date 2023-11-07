@@ -3,12 +3,15 @@
 
 ## Features
 
-1. UML domain model. 
-2. Django model, Basic views and urls that are in a web page.
+* UML domain model. 
+* Django model, Basic views, and urls that are in a web page.
 
 ## Milestone
 
-1. -
+* Completed domain model.
+* Has a GitHub repository. 
+* Has a GitHub wiki. 
+* Has a basic Django model.
 
 ## Tasks
 

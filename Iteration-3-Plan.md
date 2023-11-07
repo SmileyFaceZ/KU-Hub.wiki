@@ -8,3 +8,6 @@
 * Has `Encouragement`, `Tricks hub`, and `Summary hub` pages showing posts. 
 * Automatic running of log-in view unit tests. 
 
+## Tasks
+
+All tasks were recorded on the [Project Board for Iteration 2](https://github.com/users/SmileyFaceZ/projects/3/views/3).

@@ -1,4 +1,6 @@
 ## Goals
+
+## Features
 * Improve the appearance of `Encouragement`, `Trick hub`, and `Summary hub` pages. |
 * Authenticated users can create posts.
 * Users can see their profile account page.
@@ -10,3 +12,5 @@
 * Has a profile account page.
 * Has a followers and following page.
 * Users can like and dislike posts.
+
+## Tasks

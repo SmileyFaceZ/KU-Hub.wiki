@@ -1,4 +1,6 @@
 ## Goals 
+
+## Features
 * Design and improve each views.
 * Automatic running of unit tests.
 * Users can see the notification page.

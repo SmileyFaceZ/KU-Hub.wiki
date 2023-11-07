@@ -13,12 +13,13 @@ At the start of each iteration, the project pland and project requirements are r
 |     2     | Design a Review-Hub page. |
 | | Design a login pages. |
 | | Automatic running of authentication unit tests. |
-|     3     | Improve the appearance of the login, sign-up, and home page.
+|     3     | Improve the appearance of the login, sign-up, and `Review`.
 | | Design `Encouragement`, `Tricks hub`, and `Summary hub` features views and urls. |
 | | Automatic running of view unit tests. |
 |     4     | Improve the appearance of `Encouragement`, `Trick hub`, and `Summary hub` pages. |
 || Authenticated users can create posts.|
 || Users can see their profile account page.|
+|| Users can follower other user.|
 || Users can like and dislike posts.|
 |     5     | Design and improve `Review hub` views.
 || Automatic running of unit tests. |

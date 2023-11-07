@@ -53,5 +53,5 @@ We set the limit all lines to a maximum of 79 characters.
 
 6. Style Checker
 
-We will run `flake8`, `pylint`, and `mypy` when pushing code to the remote repository.
+We will run `flake8`, and `mypy` when pushing code to the remote repository.
 

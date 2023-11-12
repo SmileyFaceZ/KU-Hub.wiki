@@ -1,4 +1,5 @@
 ## Goals
+A workable web application with 3 features which are `Encouragement`, `Tricks hub`, and `Summary hub`
 
 ## Features
 * Improve the appearance of the login, sign-up, and home page.

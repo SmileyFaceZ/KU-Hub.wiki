@@ -1,4 +1,5 @@
 ## Goals
+A workable web application for Kasetsart University students. Students can create posts, join study groups, follow other students, like or dislike posts, and join or create a study group.
 
 ## Features
 * Appearance improvements of the `Tricks Hub`, and `Summary Hub` pages.

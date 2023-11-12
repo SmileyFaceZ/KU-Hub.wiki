@@ -1,16 +1,22 @@
 ## Goals
 
 ## Features
-* Improve the appearance of `Encouragement`, `Trick hub`, and `Summary hub` pages. |
+* Appearance improvements of the `Tricks Hub`, and `Summary Hub` pages.
 * Authenticated users can create posts.
-* Users can see their profile account page.
-* In the profile page users can see their followers list and users they follow
+* Users can see their profile settings page.
+* Users can change their display photo and biography on the profile settings page.
+* Users can see their followers list and the users they follow on the menu bar
 * Users can like and dislike others' posts.
+* Users can join and create study groups on the Group Hub page.
+* The application takes users to other users' profile pages when they click on the display picture of other users' posts
+* Users' profile pages show their posts
+
 
 ## Milestones
 * Authenticated users can create posts. 
 * Has a profile account page.
 * Has a followers and following page.
 * Users can like and dislike posts.
+* Group Hub page
 
 ## Tasks

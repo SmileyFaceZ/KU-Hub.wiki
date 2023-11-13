@@ -25,7 +25,7 @@ KU-Hub is a **community platform** that allows users to **share** summary sheets
 
 ## Retrospectives 🎥
 
-* [Iteration1 Retrospective](https://github.com/SmileyFaceZ/KU-Hub/wiki/Iteration-1-Retrospective)
-* [Iteration2 Retrospective](https://github.com/SmileyFaceZ/KU-Hub/wiki/Iteration-2-Retrospective)
-* [[Iteration3 Retrospective]]
-* [[Iteration4 Retrospective]]
+* [Iteration 1 Retrospective](https://github.com/SmileyFaceZ/KU-Hub/wiki/Iteration-1-Retrospective)
+* [Iteration 2 Retrospective](https://github.com/SmileyFaceZ/KU-Hub/wiki/Iteration-2-Retrospective)
+* [[Iteration 3 Retrospective]]
+* [[Iteration 4 Retrospective]]

@@ -1,5 +1,5 @@
 ## What went right
-* We communicate more.
+* We communicated more.
 * We solve problems together right away.
 
 ## What went wrong

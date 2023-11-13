@@ -16,15 +16,13 @@ The application is intended for KU students who want to gain more knowledge rega
 
 ## Alternative Products and Solutions
 
-There are other free web-based applications cater to similar needs. One such products are:
-
 * `KUclap` - KU General Education courses reviews web application, the place where KU students can create, read and share the reviews! 
 
 ## Main Features
-1. `Authentication system`: Students can login with email.
+1. `Authentication system`: Students can log in with email.
 2. `Summary Hub system`: 
     - Students can post their summary notes for other students who study the subject. 
     - Students can write lesson summaries for each subject.
 3. `Review Hub system`: Students can write reviews for each subject. Describe what the subject is like overall. 
 4. `Tricks Hub system`: Students can share effective learning techniques for each subject on the platform.
-5. `Group Hub system`: Students can ...
+5. `Group Hub system`: Students can join study groups and can arrange a meeting for their group to study together via google meet. The program will generate Google Meet links using API from Google calendar

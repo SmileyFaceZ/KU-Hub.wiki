@@ -8,6 +8,7 @@ KU-Hub is a **community platform** that allows users to **share** summary sheets
 * [[Development Plan]]
 * [[Coding Style]]
 * [Domain Model](https://github.com/SmileyFaceZ/KU-Hub/assets/113492355/b93af85a-16ac-40f8-8419-e93c174e984b)
+* [Class Diagram](https://cdn.discordapp.com/attachments/1138113303927857182/1178403748972867664/KU-Hub_UML_Project-2.png?ex=65760503&is=65639003&hm=a0868a59528a485325d56b0547c4b76ff0869253bbfdd35ace465baacca687ce&)
 
 
 ## Iteration Plans 🔄

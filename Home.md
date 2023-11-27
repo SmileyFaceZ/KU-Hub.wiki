@@ -7,7 +7,7 @@ KU-Hub is a **community platform** that allows users to **share** summary sheets
 * [[Requirements]]
 * [[Development Plan]]
 * [[Coding Style]]
-* [Domain Model](https://discord.com/channels/996725055746752562/1138113303927857182/1178520900627345418)
+* [Domain Model](https://cdn.discordapp.com/attachments/1138113303927857182/1178520900262432869/DB_project-2.png?ex=6576721e&is=6563fd1e&hm=77ead1d058f3243bf962cae266a4d1ac300351f278441bcc8acde4b8906408da&)
 * [Class Diagram](https://cdn.discordapp.com/attachments/1138113303927857182/1178403748972867664/KU-Hub_UML_Project-2.png?ex=65760503&is=65639003&hm=a0868a59528a485325d56b0547c4b76ff0869253bbfdd35ace465baacca687ce&)
 
 

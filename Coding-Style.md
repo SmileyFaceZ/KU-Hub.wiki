@@ -45,11 +45,11 @@ from kuhub.models import Post
 
 4. Indentation
 
-We will use 4 spaces per indentation level. (Or taps to stay consistent)
+We will use taps to stay consistent
 
 5. Maximum line length
 
-We set the limit all lines to a maximum of 79 characters.
+We set the limit for all lines to a maximum of 79 characters.
 
 6. Style Checker
 

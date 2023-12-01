@@ -7,7 +7,7 @@
 ![create event](https://github.com/SmileyFaceZ/KU-Hub/assets/112929023/55397eea-96d3-4e96-aae6-3710c9e25630)
 ### **Join group**
 ![image](https://github.com/SmileyFaceZ/KU-Hub/assets/113491011/1a954773-9c7d-4a15-b3ff-7bcebca5e191)
-### **create group**
+### **Create group**
 ![image](https://github.com/SmileyFaceZ/KU-Hub/assets/113491011/e3587c7a-58fb-4c64-bae2-883bc5f9a496)
-### **post trick**
+### **Post trick**
 ![image](https://github.com/SmileyFaceZ/KU-Hub/assets/113491011/83851470-3536-4aae-8ca2-587bf7ec237e)

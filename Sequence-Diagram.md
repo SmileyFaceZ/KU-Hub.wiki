@@ -1,4 +1,13 @@
 # Sequence Diagram
+###  **Log-in**
+![KHC_001 Login](https://github.com/SmileyFaceZ/KU-Hub/assets/113490970/38fa9897-1bbb-46bf-a4cf-e13688fe703a)
+
+###  **Sign-in**
+![KHC_001 Login-2](https://github.com/SmileyFaceZ/KU-Hub/assets/113490970/a8f37ba9-885e-46db-b826-6a248597ec3d)
+
+###  **Post Summary Sheet**
+![KHC_003 Summary post](https://github.com/SmileyFaceZ/KU-Hub/assets/113490970/b2575837-e096-41a7-ab2a-d11518642247)
+
 ###  **Comment on a post**
 ![comment on a post](https://github.com/SmileyFaceZ/KU-Hub/assets/112929023/af086b6a-a31b-445e-9624-6d6d1b985c6f)
 

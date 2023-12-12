@@ -9,16 +9,18 @@
 ![KHC_003 Summary post](https://github.com/SmileyFaceZ/KU-Hub/assets/113490970/b2575837-e096-41a7-ab2a-d11518642247)
 
 ###  **Comment on a post**
-![comment on a post](https://github.com/SmileyFaceZ/KU-Hub/assets/112929023/af086b6a-a31b-445e-9624-6d6d1b985c6f)
+![comment on a post (1)](https://github.com/SmileyFaceZ/KU-Hub/assets/112929023/666850b5-6c0d-4140-8e62-362b921cb513)
+
 
 ###  **Edit post**
-![edit post](https://github.com/SmileyFaceZ/KU-Hub/assets/112929023/9cd780db-5ebe-48f0-98c4-7b4d87601ca0)
+![edit post (1)](https://github.com/SmileyFaceZ/KU-Hub/assets/112929023/ad491cec-ad90-4c7f-beaf-408f58db6727)
 
 ###  **Create an event**
-![create event](https://github.com/SmileyFaceZ/KU-Hub/assets/112929023/55397eea-96d3-4e96-aae6-3710c9e25630)
+![create event (1)](https://github.com/SmileyFaceZ/KU-Hub/assets/112929023/7a70ff0e-d76f-45b4-ab7b-3a27d0669cc6)
 
 ### **Create Review Post**
 ![create review post](https://github.com/SmileyFaceZ/KU-Hub/assets/113492355/f8857607-67d8-4497-b799-0cb11378e810)
+
 
 ### **Like Post**
 ![like](https://github.com/SmileyFaceZ/KU-Hub/assets/113492355/bc4a50ba-fdf2-4269-9586-1dfa2321f16a)

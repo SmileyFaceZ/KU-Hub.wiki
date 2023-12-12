@@ -29,10 +29,10 @@
 ![dislike](https://github.com/SmileyFaceZ/KU-Hub/assets/113492355/b589b416-eb92-4b72-988d-a12057d9a712)
 
 ### **Join group**
-![image](https://github.com/SmileyFaceZ/KU-Hub/assets/113491011/1a954773-9c7d-4a15-b3ff-7bcebca5e191)
+![join group](https://github.com/SmileyFaceZ/KU-Hub/assets/113491011/b6eefc8a-0d45-4883-af75-34e7c3354729)
 
 ### **Create group**
-![image](![create group](https://github.com/SmileyFaceZ/KU-Hub/assets/113491011/e9daf7bb-e061-4215-ab2d-716f7c70d6df))
+![create group](https://github.com/SmileyFaceZ/KU-Hub/assets/113491011/e9daf7bb-e061-4215-ab2d-716f7c70d6df))
 
 ### **Post trick**
 ![image](https://github.com/SmileyFaceZ/KU-Hub/assets/113491011/83851470-3536-4aae-8ca2-587bf7ec237e)

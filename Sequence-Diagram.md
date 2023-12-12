@@ -30,7 +30,7 @@
 ![image](https://github.com/SmileyFaceZ/KU-Hub/assets/113491011/1a954773-9c7d-4a15-b3ff-7bcebca5e191)
 
 ### **Create group**
-![image](https://github.com/SmileyFaceZ/KU-Hub/assets/113491011/e3587c7a-58fb-4c64-bae2-883bc5f9a496)
+![image](![create group](https://github.com/SmileyFaceZ/KU-Hub/assets/113491011/e9daf7bb-e061-4215-ab2d-716f7c70d6df))
 
 ### **Post trick**
 ![image](https://github.com/SmileyFaceZ/KU-Hub/assets/113491011/83851470-3536-4aae-8ca2-587bf7ec237e)

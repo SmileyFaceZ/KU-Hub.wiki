@@ -18,13 +18,13 @@
 ![create event](https://github.com/SmileyFaceZ/KU-Hub/assets/112929023/55397eea-96d3-4e96-aae6-3710c9e25630)
 
 ### **Create Review Post**
-![create post](https://media.discordapp.net/attachments/1138113303927857182/1180447929404755988/Screenshot_2566-12-02_at_16.49.07.png?ex=657d74ce&is=656affce&hm=f92cfba1f560f29458e5efb6917b64dfb8665c60ade8c92e1387dff946189f2b&=&format=webp&width=1702&height=1138)
+![create review post](https://github.com/SmileyFaceZ/KU-Hub/assets/113492355/f8857607-67d8-4497-b799-0cb11378e810)
 
 ### **Like Post**
-![like post](https://cdn.discordapp.com/attachments/1138113303927857182/1180447929807421470/Screenshot_2566-12-02_at_16.53.03.png?ex=657d74ce&is=656affce&hm=1a031a9b4a50e33ac393b5d53f38d1ec601e11a600e5917e87e79ad9beb47bd5&)
+![like](https://github.com/SmileyFaceZ/KU-Hub/assets/113492355/bc4a50ba-fdf2-4269-9586-1dfa2321f16a)
 
 ### **Dislike Post**
-![dislike post](https://cdn.discordapp.com/attachments/1138113303927857182/1180447929807421470/Screenshot_2566-12-02_at_16.53.03.png?ex=657d74ce&is=656affce&hm=1a031a9b4a50e33ac393b5d53f38d1ec601e11a600e5917e87e79ad9beb47bd5&)
+![dislike](https://github.com/SmileyFaceZ/KU-Hub/assets/113492355/b589b416-eb92-4b72-988d-a12057d9a712)
 
 ### **Join group**
 ![image](https://github.com/SmileyFaceZ/KU-Hub/assets/113491011/1a954773-9c7d-4a15-b3ff-7bcebca5e191)
